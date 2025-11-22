@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anime Neon World</title>
+<style>
+  /* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* NAVBAR */
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 15px 0;
+    background: rgba(0, 0, 0, 0.8);
+    backdrop-filter: blur(10px);
+    border-bottom: 2px solid #ff6b6b;
+    box-shadow: 0 4px 10px rgba(255, 107, 107, 0.3);
+    animation: navbarPulse 3s ease-in-out infinite;
+    z-index: 1000;
+}
+
+@keyframes navbarPulse {
+    0%, 100% { box-shadow: 0 4px 10px rgba(255, 107, 107, 0.3); }
+    50% { box-shadow: 0 4px 20px rgba(78, 205, 196, 0.5); }
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.zzi {
+    font-size: 28px;
+    font-weight: bold;
+    color: #ff6b6b;
+    text-shadow: 0 0 10px #ff6b6b;
+    animation: logoGlow 2s ease-in-out infinite alternate;
+}
+
+@keyframes logoGlow {
+    0% { text-shadow: 0 0 10px #ff6b6b; }
+    100% { text-shadow: 0 0 20px #4ecdc4; }
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+}
+
+.nav-menu li {
+    margin-left: 30px;
+}
+
+.nav-menu a {
+    font-size: 18px;
+    font-weight: 500;
+    color: #fff;
+    text-decoration: none;
+    position: relative;
+    transition: 0.3s;
+}
+
+.nav-menu a::before {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: linear-gradient(90deg, #ff6b6b, #4ecdc4);
+    transition: width 0.3s ease;
+}
+
+.nav-menu a:hover {
+    color: #4ecdc4;
+    transform: translateY(-2px);
+    text-shadow: 0 0 8px #4ecdc4;
+}
+
+.nav-menu a:hover::before {
+    width: 100%;
+}
+
+/* ------------------------------
+   GLOBAL STYLE
+--------------------------------*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    color: #fff;
+    background: url('pp.jpg') no-repeat center/cover;
+    background-attachment: fixed;
+}
+
+/* Overlay untuk membuat background lebih gelap */
+body::before {
+    content: "";
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.55);
+    backdrop-filter: blur(2px);
+    z-index: -1;
+}
+/* ------------------------------
+   HERO SECTION
+--------------------------------*/
+.hero {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    color: #00eaff;
+    text-shadow: 0 0 25px #00eaff;
+    animation: glow 3s infinite alternate;
+}
+
+@keyframes glow {
+    0% { text-shadow: 0 0 15px #00eaff; }
+    100% { text-shadow: 0 0 35px #00ffbf; }
+}
+
+.hero p {
+    margin-top: 20px;
+    font-size: 22px;
+    color: #dffcff;
+}
+
+/* ------------------------------
+   SECTION TENTANG ANIME
+--------------------------------*/
+#tentang {
+    padding: 100px 20px;
+    background: rgba(0,0,0,0.6);
+    backdrop-filter: blur(10px);
+    border-top: 2px solid #00eaff;
+    border-bottom: 2px solid #00eaff;
+    margin-top: 50px;
+}
+
+.section-title {
+    font-size: 40px;
+    color: #00eaff;
+    text-shadow: 0 0 15px #00eaff;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.text-box {
+    max-width: 900px;
+    margin: auto;
+    background: rgba(0,0,0,0.3);
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid #00eaff;
+    box-shadow: 0 0 15px #00eaff;
+}
+
+.text-box p {
+    font-size: 20px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+    color: #eaffff;
+}
+</style>
+
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="zzi">Anime World</h1>
+            <ul class="nav-menu">
+                <li><a href="anime word.html">Home</a></li>
+                <li><a href="#characters">Karakter</a></li>
+                <li><a href="about.html">Tentang</a></li>
+                <li><a href="#contact">Kontak</a></li>
+            </ul>
+        </div>
+    </nav>
+
+<!-- HERO -->
+<section id="home" class="hero">
+    <div>
+        <h1>Selamat Datang di Dunia Anime World</h1>
+        <p>Tempat di mana para karakter anime bertemu menjadi satu.</p>
+    </div>
+</section>
+
+<!-- TENTANG ANIME -->
+<section id="tentang">
+    <h2 class="section-title">Tentang Anime</h2>
+
+    <div class="text-box">
+        <p><b>Anime</b> adalah animasi khas Jepang yang memiliki gaya unik, cerita menarik, dan karakter dengan ekspresi kuat.</p>
+
+        <p>Anime mencakup berbagai genre seperti aksi, romansa, fantasi, petualangan, komedi, hingga horor – membuatnya diminati banyak orang dari seluruh dunia.</p>
+
+        <p><b>Karakter Anime</b> biasanya memiliki ciri khas tertentu seperti mata besar, warna rambut mencolok, dan kepribadian kuat. Setiap karakter dibuat dengan detail untuk membuat penonton terpikat.</p>
+
+        <p><b>Rekomendasi Anime Terbaru:</b><br>
+        ✔ Solo Leveling<br>
+        ✔ Jujutsu Kaisen Season Baru<br>
+        ✔ Demon Slayer: Hashira Training<br>
+        ✔ Frieren Beyond Journey’s End<br>
+        ✔ One Piece (Arc terbaru)</p>
+
+        <p>Animasinya penuh warna, aksi memukau, dan emosi yang dalam — itulah yang membuat anime tidak pernah membosankan.</p>
+    </div>
+</section>
+
+</body>
+</html>
